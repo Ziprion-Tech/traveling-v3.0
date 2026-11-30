@@ -5,7 +5,7 @@ Version 3.0 of the Alive Dreams Holidays website — a premium, editorial multi-
 ## Live links
 
 - **Production:** https://traveling-v3-0.vercel.app
-- **GitHub:** https://github.com/kushik12debnath-bit/traveling-v3.0
+- **GitHub:** https://github.com/Ziprion-Tech/traveling-v3.0
 - **Local:** http://localhost:5174
 
 ## Local preview
