@@ -325,7 +325,7 @@ function footer() {
   </div>
   <div class="container footer-bottom">
     <p>© <span data-year>2026</span> Alive Dreams Holidays Pvt. Ltd. All rights reserved.</p>
-    <div class="legal"><span>GST-compliant billing</span><span>Kolkata, West Bengal</span><span class="credit">Developed by <strong>Ziprion Tech</strong></span></div>
+    <div class="legal"><span>GST-compliant billing</span><span>Kolkata, West Bengal</span><span class="credit">Developed by <strong>Ziprion</strong></span></div>
   </div>
 </footer>`;
 }
