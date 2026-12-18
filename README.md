@@ -42,3 +42,10 @@ Every page is plain HTML, so GitHub Pages or any static host also works. `sitema
 - `scripts/build-pages.js` is a legacy content generator and is disabled by default so it cannot overwrite the hand-tuned premium pages. It requires `ALLOW_LEGACY_REBUILD=1` to run.
 - The site respects `prefers-reduced-motion`; all animations and autoplaying rails are disabled there.
 - Forms intentionally hand off to WhatsApp instead of posting to a backend. No personal data is stored by the site.
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
